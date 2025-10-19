@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Tríptico — CipherMorph</title>
+  <style>
+    @media print {
+      body { margin: 0; }
+    }
+    body {
+      font-family: Segoe UI, Arial, sans-serif;
+      margin: 0;
+      background: #f7f9fb;
+    }
+    header { background:#0b132b; color:#fff; padding:16px 22px; }
+    .columns {
+      column-count: 3;
+      column-gap: 24px;
+      padding: 16px 22px 32px;
+    }
+    h1,h2 { break-inside: avoid; }
+    .card { background:#fff; padding:12px 14px; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,.1); margin:8px 0; break-inside: avoid; }
+    code { background:#eef2f7; padding:1px 4px; border-radius:4px; }
+    .small { color:#607d8b; font-size: 12px; }
+  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <header>
+    <h1>CipherMorph — Encriptador Metamórfico Visual</h1>
+    <div class="small">Guía rápida de instalación y uso</div>
+  </header>
+  <div class="columns">
+    <section class="card">
+      <h2>1) Instalación</h2>
+      <p>Ejecutable para Windows: <strong>CipherMorph.exe</strong></p>
+      <ul>
+        <li>Copie el archivo en una carpeta de su preferencia.</li>
+        <li>No requiere instalación adicional ni conexión a internet.</li>
+        <li>Opcional: ejecute como usuario estándar.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2) Inicio</h2>
+      <p>Al abrir, verá el menú principal con tres opciones: <strong>Encriptar</strong>, <strong>Desencriptar</strong> y <strong>Salir</strong>.</p>
+      <ul>
+        <li>Haga clic en <strong>Encriptar</strong> para cifrar un texto.</li>
+        <li>Haga clic en <strong>Desencriptar</strong> para recuperar el texto original.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3) Reglas de entrada</h2>
+      <ul>
+        <li>Longitud: <strong>1 a 10</strong> caracteres</li>
+        <li>Caracteres válidos: <code>a-z</code>, <code>A-Z</code>, <code>0-9</code></li>
+        <li>Sin espacios ni símbolos especiales</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4) Encriptar</h2>
+      <ol>
+        <li>Ingrese el texto válido.</li>
+        <li>Seleccione el método: <strong>A</strong> (Híbrido Caótico-Visual) o <strong>B</strong> (Afin-Helicoidal).</li>
+        <li>Active <em>Semilla temporal</em> o ingrese una semilla manual (opcional).</li>
+        <li>Opcional: active <em>Modo educativo</em> para ver el paso a paso.</li>
+        <li>Presione <strong>Encriptar</strong>. Copie el resultado con el botón <em>Copiar</em>.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>5) Desencriptar</h2>
+      <ol>
+        <li>Pegue el texto cifrado (solo alfanumérico).</li>
+        <li>Seleccione el método correspondiente (A o B). El prefijo del texto debe coincidir.</li>
+        <li>Presione <strong>Desencriptar</strong>. El resultado debe coincidir exactamente con el original.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>6) Solución de problemas</h2>
+      <ul>
+        <li><strong>Error de validación:</strong> verifique longitud y caracteres permitidos.</li>
+        <li><strong>Cabecera inválida:</strong> el texto cifrado debe iniciar por <code>A</code> o <code>B</code>.</li>
+        <li><strong>Resultado vacío:</strong> asegúrese de pegar el texto completo.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7) Créditos</h2>
+      <p>Desarrollado por: <em>(complete aquí)</em><br>Contacto: <em>(email/telefono)</em></p>
+      <p class="small">Para el informe técnico consulte <code>docs/tecnica.md</code>.</p>
+    </section>
+  </div>
+</body>
+<!-- Imprimir en orientación horizontal para formato tríptico -->
+</html>
+
